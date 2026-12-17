@@ -5,6 +5,14 @@
   <b>Security Researcher | Offensive Security | Vulnerability Research</b>
 </p>
 
+<p align="center">
+  <a href="#vulnerability-research--cves">
+    <img src="https://img.shields.io/badge/Published_CVEs-3-DC2626?style=flat-square&logoColor=white" alt="Published CVEs" />
+  </a>
+  <a href="https://www.credly.com/badges/03ec9747-e945-4c26-b8db-678a5ae1190e/public_url">
+    <img src="https://img.shields.io/badge/HTB-CWES-9FEF00?style=flat-square&logo=hackthebox&logoColor=black" alt="HTB CWES" />
+  </a>
+</p>
 
 ---
 
@@ -17,7 +25,7 @@ My interests lie in offensive security, vulnerability research, and exploit deve
 - Focused on **Offensive Security and Vulnerability Research**
 - Interested in **Penetration Testing and Red Team Operations**
 - Conducting independent security research and responsible vulnerability disclosure
-- Reported vulnerabilities assigned **CVE identifiers**
+- Discovered and responsibly reported **3 vulnerabilities assigned CVE identifiers**
 - Exploring **Exploit Development and Reverse Engineering**
 - Interested in **Low-Level Security and Operating System Internals**
 
@@ -89,10 +97,11 @@ My work and interests are centered around offensive security and vulnerability r
 
 I conduct independent security research focused on discovering, analyzing, and responsibly disclosing security vulnerabilities.
 
-Two vulnerabilities I reported have been assigned CVE identifiers.
+Three vulnerabilities I reported have been assigned CVE identifiers.
 
 | CVE ID | Official Record |
 |--------|-----------------|
+| **CVE-2026-126674** | [View on CVE.org](https://www.cve.org/CVERecord?id=CVE-2026-126674) |
 | **CVE-2026-13693** | [View on CVE.org](https://www.cve.org/CVERecord?id=CVE-2026-13693) |
 | **CVE-2026-13694** | [View on CVE.org](https://www.cve.org/CVERecord?id=CVE-2026-13694) |
 
